@@ -25,6 +25,16 @@ foreign key(studentid) references student(studentid),
 foreign key(courseid) references course(courseid)
 );
 
+CREATE TABLE employees (
+    employee_id INT PRIMARY KEY,
+    employee_name VARCHAR(50),
+    department VARCHAR(30),
+    job_role VARCHAR(40),
+    salary INT,
+    experience INT,
+    city VARCHAR(30)
+);
+
 insert into student(firstname,lastname,birthdate,gender)
 values
 ('John', 'Doe', '2008-05-15', 'Male'),
