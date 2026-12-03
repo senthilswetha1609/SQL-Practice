@@ -95,3 +95,5 @@ select * from course;
 select  firstname,lastname from student ;
 
 select  studentid,courseid from  enrollment;
+
+SELECT * FROM employees;
