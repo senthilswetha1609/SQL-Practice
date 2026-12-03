@@ -76,6 +76,18 @@ values
 (9, 8, '2021-08-20'),
 (10, 9, '2022-01-15');
 
+INSERT INTO employees VALUES
+(101, 'Arun', 'IT', 'Developer', 45000, 2, 'Chennai'),
+(102, 'Priya', 'HR', 'HR Executive', 35000, 3, 'Bangalore'),
+(103, 'Kavin', 'Finance', 'Accountant', 40000, 4, 'Chennai'),
+(104, 'Divya', 'IT', 'Data Analyst', 55000, 3, 'Coimbatore'),
+(105, 'Rahul', 'Sales', 'Sales Executive', 30000, 1, 'Chennai'),
+(106, 'Sneha', 'IT', 'Data Scientist', 70000, 5, 'Bangalore'),
+(107, 'Vijay', 'HR', 'HR Manager', 60000, 6, 'Chennai'),
+(108, 'Nisha', 'Finance', 'Financial Analyst', 50000, 3, 'Mumbai'),
+(109, 'Ajay', 'Sales', 'Sales Manager', 65000, 7, 'Bangalore'),
+(110, 'Meena', 'IT', 'Software Tester', 42000, 2, 'Chennai');
+
 select * from student;
 
 select * from course;
